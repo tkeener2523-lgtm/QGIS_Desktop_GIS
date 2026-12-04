@@ -48,9 +48,47 @@ A few skills that were demonstrated through these tutorials were as follows:
 - Creating exportable layouts
 - Overall use of QGIS application
 
+## How to View / Run
+1. Prerequisites
+  Ensure you have QGIS Desktop (Version 3.x LTR recommended) installed on your operating system.
+2. Exploring the Projects
+  Clone or download this repository to your local machine:
+  Navigate to the projects/ folder to access the complete .qgz project files.
+  Double-click any project file to open it directly in QGIS. Note that absolute or relative paths to source datasets must match your local directory structure if layers prompt for missing sources upon    opening.
+3. Reviewing Map Outputs
+  Navigate to the outputs/ folder to view the exported .png screenshots showing the Layer Panel and Map Canvas for each completed tutorial.
+
 ## Reflection
 
 This module was very helpful in introducing the QGIS desktop application. As never using this application before, I was able to see the tremendous capabilities an open-source project can deploy with spatial data. The tutorials gave me a clearer picture on how to use the application, import various types of data, performing spatial analysis, and styling maps for public use. The most challenging part of this project was learning where all the different functions and applications were located within the software. With this being an open-source software, it did not seem as polished as ArcGIS Pro, but it had all the same and if not more capabilities for handling spatial data. I anticipate using these skills to continue exploring QGIS, as well as, exploring different types of open-source GIS softwares. 
 
 ## Repository Structure
 This Github Repo is structured into two parts: Projects and Inputs. Projects contain the QGIS GQZ files where GIS processing was completed. Outputs contain PNG files of the outcomes from the completed tutorials.
+
+/
+├── LICENSE
+├── README.md
+└── projects/
+    ├── .gitkeep
+    ├── Basic_Raster_Styling_and_analysis_Keener.qgz
+    ├── Basic_Vector_Styling_Keener.qgz
+    ├── Calculating_Line_Length_Keener.qgz
+    ├── Importing_Spreadsheets_or_CSV_files_Keener.qgz
+    ├── PerformingSpatial_Joins_Keener.qgz
+    ├── Performing_Spatial _Queries_Keener.qgz
+    ├── Performing_Table_Joins_Keener.qgz
+    ├── Working_with_Projections_Keener.qgz
+    ├── Working_with_attributes_Keener.qgz
+    ├── making_a_maps_Keener.qgz
+    └── output/
+        ├── .gitkeep
+        ├── basic_raster_styling_and_analysis_Keener.png
+        ├── calculating_line_length_Keener.png
+        ├── importing_spreadsheetsor_CSV_fles_Keener.png
+        ├── making_a_map_Keener.png
+        ├── performing_spatial_joins_Keener.png
+        ├── performing_spatial_queries_Keener.png
+        ├── performing_table_joins_Keener.png
+        ├── vector_styling_Keener.png
+        ├── working_with_attributes_Keener.png
+        └── working_with_projections_Keener.png
