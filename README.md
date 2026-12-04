@@ -65,6 +65,7 @@ This module was very helpful in introducing the QGIS desktop application. As nev
 ## Repository Structure
 This Github Repo is structured into two parts: Projects and Inputs. Projects contain the QGIS GQZ files where GIS processing was completed. Outputs contain PNG files of the outcomes from the completed tutorials.
 
+
 /
 ├── LICENSE
 ├── README.md
